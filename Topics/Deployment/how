@@ -1,0 +1,30 @@
+1. Android deployment – Play Store
+1. Complete the Flutter application and test it.
+2. Update the app version and build number in pubspec.yaml.
+3. Configure app signing using a Keystore.
+4. Generate the release build:
+   flutter build appbundle --release
+5. Open Google Play Console.
+6. Create the application.
+7. Upload the .aab file.
+8. Add app name, description, screenshots and icon.
+9. Complete required policy and app information.
+10. Submit for Google review.
+11. Once approved, publish the application.
+2. iOS deployment – App Store
+1. Complete the Flutter application and test it.
+2. Update the app version and build number.
+3. Open the iOS project in Xcode on macOS.
+4. Configure Bundle Identifier.
+5. Configure signing and provisioning profiles.
+6. Generate the release build:
+   flutter build ios --release
+7. Create an archive using Xcode.
+8. Upload the archive to App Store Connect.
+9. Test the application using TestFlight.
+10. Add app name, description and screenshots.
+11. Submit the application for Apple's review.
+12. Once approved, publish it on the App Store.
+Remember:
+- Android: Flutter → AAB → Play Console → Review → Publish.
+- iOS: Flutter → Xcode Archive → App Store Connect → TestFlight → Review → Publish.
